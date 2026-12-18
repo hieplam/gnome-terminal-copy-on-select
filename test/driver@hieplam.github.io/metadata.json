@@ -1,0 +1,13 @@
+{
+  "uuid": "driver@hieplam.github.io",
+  "name": "e2e driver",
+  "description": "Test only.",
+  "shell-version": [
+    "45",
+    "46",
+    "47",
+    "48",
+    "49",
+    "50"
+  ]
+}

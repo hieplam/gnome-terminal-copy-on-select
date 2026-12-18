@@ -1,0 +1,14 @@
+{
+  "uuid": "gnome-terminal-copy-on-select@hieplam.github.io",
+  "name": "Terminal Copy on Select",
+  "description": "Text selected with the mouse in a terminal also goes to the clipboard, so Ctrl+V pastes it.",
+  "shell-version": [
+    "45",
+    "46",
+    "47",
+    "48",
+    "49",
+    "50"
+  ],
+  "url": "https://github.com/hieplam/gnome-terminal-copy-on-select"
+}
